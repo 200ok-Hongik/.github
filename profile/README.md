@@ -10,11 +10,19 @@
     />
   </a>
 
+  
+
   <h1 align="center">SSOK</h1>
+
+
 
   <p align="center">
     헷갈리는 분리배출 정보를 사진 한 장으로 쏙!<br />
     AI 이미지 분석과 지역별 배출 정보를 활용한 맞춤형 분리배출 서비스
+  </p>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/🏆_2026년도_졸업프로젝트_하반기_시상식-장려상-D4A017?style=for-the-badge" alt="2026년도 졸업프로젝트 하반기 시상식 장려상" />
   </p>
 
   <p align="center">
@@ -27,9 +35,13 @@
   <p align="center">홍익대학교 컴퓨터공학과 졸업 프로젝트 · 팀 200 OK</p>
 </div>
 
+
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/200ok-Hongik/.github/main/profile/assets/main.jpg" alt="사진 한 장으로 해결하는 AI 분리배출 판정 서비스 SSOK" width="100%" />
+  <img src="https://raw.githubusercontent.com/200ok-Hongik/.github/main/profile/assets/scan-photo.jpg" alt="재활용품을 촬영하면 품목·상태·지역 기준을 분석해 올바른 배출 방법을 안내" width="100%" />
 </p>
+
+<br />
 
 <br />
 
@@ -44,10 +56,8 @@
 - **기간**: 2026.03 ~ 진행 중
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/200ok-Hongik/.github/main/profile/assets/scan-photo.jpg" alt="재활용품을 촬영하면 품목·상태·지역 기준을 분석해 올바른 배출 방법을 안내" width="100%" />
+  <img src="https://raw.githubusercontent.com/200ok-Hongik/.github/main/profile/assets/main.jpg" alt="사진 한 장으로 해결하는 AI 분리배출 판정 서비스 SSOK" width="100%" />
 </p>
-
-<br />
 
 
 ## 주요 기능
